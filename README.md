@@ -1,6 +1,6 @@
 # Cupiel
 
-**Farm-to-Fragrance Cold Chain, Botanical Processing & Public-Facing Cosmetic/Perfume Brand**  
+**Farm-to-Fragrance Cold Chain, Botanical Processing & Public-Facing Cosmetic/Perfume Brand**
 *Part of the Mul Biotech Farms Ecosystem — Standalone brand identity targeting full public launch by the end of 2032.*
 
 ---
@@ -12,8 +12,6 @@
 ---
 
 ## The Problem: Why Farmers Lose Value
-
-Perishable botanicals, aromatic crops, and specialty agricultural produce suffer from severe structural inefficiencies at the farm gate:
 
 - **Post-Harvest Losses:** Lack of immediate temperature-controlled storage causes rapid degradation of delicate botanicals and essential oil yields.
 - **Distress Selling:** Without preservation or processing options, farmers are forced to sell raw harvests immediately at depressed farm-gate prices.
@@ -51,17 +49,25 @@ These processed ingredients are supplied globally to **perfumery houses, cosmeti
 
 ```text
 Cupiel-Perfume/
-├── .github/workflows/                # Automated GitHub Pages / Jekyll deployment workflows
-├── CUPIEL_Marketing_Strategy.pdf     # Brand positioning and marketing strategy documentation
-├── CUPIEL_Website_Documentation.pdf  # Technical and structural documentation for the web presence
-├── LICENSE                           # BSD-3-Clause License
-├── PROJECT_SUMMARY.pdf               # Executive overview and project summary
-├── README.md                         # Project documentation and 2032 roadmap
-├── cupiel_policies.html              # Brand policies, terms, and compliance pages
-├── index.html                        # Primary landing page for the Cupiel web presence
-├── robots.txt                        # Search engine crawler directives
-└── sitemap.xml                       # XML sitemap for SEO indexing
+├── .github/workflows/               # Automated GitHub Pages / Jekyll deployment workflows
+├── CUPIEL_Marketing_Strategy.pdf    # Brand positioning and marketing strategy documentation
+├── CUPIEL_Website_Documentation.pdf # Technical and structural documentation for the web presence
+├── LICENSE                          # BSD-3-Clause License
+├── PROJECT_SUMMARY.pdf              # Executive overview and project summary
+├── README.md                        # Project documentation and 2032 roadmap
+├── cupiel_policies.html             # Brand policies, terms, and compliance pages
+├── docs/
+│   └── cold-chain-farmer-onboarding.md  # Cold-chain specs, 5-step farmer onboarding SOP & 2031 institutional roadmap
+├── index.html                       # Primary landing page for the Cupiel web presence
+├── robots.txt                       # Search engine crawler directives
+└── sitemap.xml                      # XML sitemap for SEO indexing
 ```
+
+---
+
+## Key Documentation
+
+- [`docs/cold-chain-farmer-onboarding.md`](docs/cold-chain-farmer-onboarding.md) — Detailed technical and operational reference covering botanical cold-chain temperature zones, real-time telemetry standards, the 5-step authorized farmer onboarding SOP, and Tier 1–4 institutional supply contracts targeted by 2031.
 
 ---
 
